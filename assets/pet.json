@@ -1,0 +1,22 @@
+{
+  "size": 160,
+  "faceRight": true,
+  "volume": 0.6,
+  "swimSpeed": 1.6,
+  "bobAmount": 4,
+
+  "idle": { "image": "idle.svg" },
+  "swim": { "image": "swim.svg", "sounds": ["swim.mp3"], "soundChance": 0.3 },
+  "drag": { "image": "drag.svg", "sounds": ["drag.mp3"] },
+
+  "interactions": [
+    { "image": "happy.svg", "sounds": ["happy.mp3"], "duration": 1500 },
+    { "image": "shy.svg", "sounds": ["shy.mp3"], "duration": 1500 }
+  ],
+
+  "actionChance": 0.35,
+  "actions": [
+    { "image": "bubble.svg", "sounds": ["bubble.mp3"], "duration": 2000 },
+    { "image": "sleep.svg", "sounds": ["sleep.mp3"], "duration": 4000 }
+  ]
+}

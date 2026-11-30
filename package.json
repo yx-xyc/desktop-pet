@@ -1,0 +1,22 @@
+{
+  "name": "desktop-pet",
+  "version": "1.0.0",
+  "description": "一个会在桌面上游来游去的桌宠",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist:mac": "electron-builder --mac",
+    "dist:win": "electron-builder --win"
+  },
+  "build": {
+    "appId": "com.example.desktoppet",
+    "productName": "DesktopPet",
+    "files": ["main.js", "preload.js", "index.html", "renderer.js", "assets/**/*"],
+    "mac": { "target": "dmg" },
+    "win": { "target": "portable" }
+  },
+  "devDependencies": {
+    "electron": "^39.0.0",
+    "electron-builder": "^26.0.0"
+  }
+}
